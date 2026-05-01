@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+<meta charset="UTF-8">
+<title>Multi Alfabetik Sıralama</title>
+
+<link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<h2>Multi Alfabetik Sıralama</h2>
+
+<select id="mode">
+    <option value="number">1–100 Sayılar 🔢</option>
+    <option value="greek">Yunan Harfleri 🇬🇷</option>
+    <option value="elements">Periyodik Tablo ⛰️</option>
+    <option value="emotions">Duygular 🎭</option>
+    <option value="colors">Renkler 🎨</option>
+    <option value="rpg">RPG Eşyaları ⚔️</option>
+    <option value="provinces">Şehirler 🇹🇷</option>
+    <option value="countries">Ülkeler 🌍</option>
+    <option value="measurements">Ölçü Birimleri 📏</option>
+    <option value="materials">Malzemeler 🧱</option>
+</select>
+
+<br>
+
+<button onclick="render()">Yükle</button>
+<button onclick="sortList()">Sırala</button>
+<button onclick="copyList()">Kopyala</button>
+
+<table>
+<thead>
+<tr>
+<th>Sıra</th>
+<th>Kimlik</th>
+<th>Okunuş</th>
+<th>Sembol</th>
+</tr>
+</thead>
+<tbody id="list"></tbody>
+</table>
+
+<script src="data.js"></script>
+<script src="main.js"></script>
+
+</body>
+</html>

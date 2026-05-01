@@ -1,0 +1,55 @@
+body {
+    font-family: Arial;
+    background: #111;
+    color: #eee;
+    padding: 0;
+    font-size: 12px;
+}
+
+button, select {
+    padding: 10px;
+    margin-right: 10px;
+    margin-bottom: 10px;
+}
+
+select {
+    color: white;
+}
+
+table {
+    width: 280px;
+    border-collapse: collapse;
+    font-family: monospace;
+    table-layout: fixed;
+}
+
+th, td {
+    border: 1px solid #333;
+    padding: 6px 8px;
+    text-align: left;
+}
+
+td {
+    white-space: normal;
+    overflow: visible;
+    word-break: break-word;
+}
+
+th {
+    background: #222;
+}
+
+th:nth-child(1), td:nth-child(1) { width: 60px; }
+th:nth-child(2), td:nth-child(2) { width: 60px; }
+th:nth-child(3), td:nth-child(3) { width: 100px; }
+th:nth-child(4), td:nth-child(4) { width: 60px; }
+
+tr {
+    transition: all 0.25s ease;
+}
+
+.emotion-row td {
+    padding: 10px 8px;
+    line-height: 1.3;
+    vertical-align: top;
+}
